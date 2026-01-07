@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About – Financial Anomaly Detection</title>
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    font-family:"Segoe UI", Tahoma, sans-serif;
+    background:
+       
+        url("static/about.jpg") no-repeat center center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+/* Main container */
+.about-card{
+    max-width:900px;
+    background:rgba(255,255,255,0.6);
+    backdrop-filter: blur(16px);
+    border-radius:26px;
+    padding:45px 55px;
+    box-shadow:0 25px 55px rgba(0,0,0,0.18);
+}
+
+/* Heading */
+.about-card h2{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:25px;
+    color:#1f3c88;
+    font-weight:700;
+}
+
+/* Paragraphs */
+.about-card p{
+    font-size:16.2px;
+    color:#333;
+    line-height:1.85;
+    margin-bottom:18px;
+    text-align:justify;
+}
+
+/* Highlight boxes */
+.info-box{
+    background:linear-gradient(135deg,#e0f2fe,#f0fdf4);
+    border-radius:18px;
+    padding:22px 25px;
+    margin:28px 0;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Sub headings */
+.info-box h3{
+    margin-top:0;
+    color:#0f766e;
+    font-size:20px;
+}
+
+/* Button */
+.back-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 34px;
+    border:none;
+    border-radius:30px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    background:linear-gradient(135deg,#fde68a,#fca5a5);
+    color:#7c2d12;
+    box-shadow:0 12px 30px rgba(0,0,0,0.18);
+    transition:all 0.3s ease;
+}
+
+.back-btn:hover{
+    transform:translateY(-4px) scale(1.03);
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* Emoji footer */
+.emoji-footer{
+    text-align:center;
+    font-size:26px;
+    margin-top:35px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="about-card">
+
+<h2>📘 About the System – Financial Transaction Anomaly Detection 💳🔍</h2>
+
+<p>
+💡 The <b>Unsupervised Based Financial Transaction Anomaly Detection System</b> is designed to
+identify suspicious and abnormal transaction patterns without relying on pre-labeled fraud data.
+Traditional fraud detection systems depend heavily on historical fraud records, which are often
+limited, outdated, or incomplete. In contrast, this system learns the <b>normal behavior</b> of
+financial transactions and automatically flags deviations that may indicate fraudulent activity. 🤖📊
+</p>
+
+<p>
+📈 Financial institutions process millions of transactions every day, making manual monitoring
+impractical. Fraudsters continuously evolve their strategies, making rule-based systems ineffective
+over time. To address this challenge, our system applies <b>unsupervised machine learning techniques</b>
+that adapt dynamically to changing transaction patterns and uncover hidden anomalies in real time. 🔐⚡
+</p>
+
+<div class="info-box">
+<h3>🧠 Concept of Unsupervised Learning</h3>
+<p>
+Unsupervised learning focuses on discovering patterns in data without predefined labels. 🧩
+In this system, algorithms analyze transaction attributes such as amount, frequency, time,
+location, and user behavior to build a profile of what is considered “normal.”
+Any transaction that significantly deviates from these learned patterns is marked as anomalous.
+This approach is especially effective for detecting <b>unknown or emerging fraud types</b> that have
+never been seen before. 🚨🤯
+</p>
+</div>
+
+<div class="info-box">
+<h3>📊 Risk Level Classification</h3>
+<p>
+Once anomalies are detected, the system assigns intuitive <b>risk levels</b> to transactions:
+🟢 <b>Low Risk</b> transactions closely follow normal behavior,
+🟡 <b>Medium Risk</b> transactions show moderate deviations,
+and 🔴 <b>High Risk</b> transactions exhibit extreme abnormal patterns.
+This classification helps banks and analysts prioritize investigations and take timely preventive
+actions to minimize financial losses. 💰🛡️
+</p>
+</div>
+
+<div class="info-box">
+<h3>🔐 Importance in Fraud Prevention</h3>
+<p>
+By automating anomaly detection, the system reduces human effort, increases detection accuracy,
+and enhances financial security. 🏦✨
+It supports early fraud identification, minimizes false positives, and improves customer trust.
+Overall, this solution provides a scalable, intelligent, and future-ready framework for
+protecting digital financial ecosystems. 🌍🤝
+</p>
+</div>
+
+<center>
+<button class="back-btn" onclick="location.href='/'">⬅️ Return Home 🏠</button>
+</center>
+
+
+
+</div>
+
+</body>
+</html>

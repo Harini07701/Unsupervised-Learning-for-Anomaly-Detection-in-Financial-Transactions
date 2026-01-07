@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Unsupervised Financial Anomaly Detection</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background:url("static/home.jpg") no-repeat center center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===== Page Title (Top Header) ===== */
+.page-title{
+    position:absolute;
+    top:30px;
+    width:100%;
+    text-align:center;
+    font-size:34px;
+    font-weight:800;
+    color:#ffffff;
+    text-shadow:0 4px 12px rgba(0,0,0,0.35);
+}
+
+/* ===== Glassmorphism Card ===== */
+.main-card{
+    background:rgba(255,255,255,0.55);
+    backdrop-filter: blur(14px);
+    border-radius:22px;
+    padding:45px 60px;
+    text-align:center;
+    box-shadow:0 20px 45px rgba(0,0,0,0.18);
+    max-width:620px;
+}
+
+/* Subtitle */
+.main-card p{
+    font-size:17px;
+    color:#333;
+    line-height:1.7;
+    margin-bottom:40px;
+}
+
+/* Button container */
+.btn-group{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+/* ===== Bigger Buttons ===== */
+.btn{
+    padding:18px 40px;      /* ⬅ increased size */
+    font-size:17px;         /* ⬅ bigger text */
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    font-weight:700;
+    transition:all 0.3s ease;
+    box-shadow:0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* Button colors */
+.about{
+    background:linear-gradient(135deg,#c1fcd3,#7ce0b6);
+    color:#064635;
+}
+
+.login{
+    background:linear-gradient(135deg,#dbeafe,#93c5fd);
+    color:#0f172a;
+}
+
+.signup{
+    background:linear-gradient(135deg,#fde68a,#fca5a5);
+    color:#7c2d12;
+}
+
+/* Hover effect */
+.btn:hover{
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* Emoji row */
+.emoji-row{
+    margin-top:35px;
+    font-size:26px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE HEADER TITLE -->
+<div class="page-title">
+    💳📊 Unsupervised Financial Transaction Anomaly Detection 🔍🤖
+</div>
+
+<!-- MAIN CARD -->
+<div class="main-card">
+    <p>
+        🚀 Detect hidden fraudulent patterns using <b>unsupervised machine learning</b>.  
+        This system identifies unusual financial transactions automatically without labeled data,
+        ensuring smarter, faster, and safer decisions. 🔐📈
+    </p>
+
+    <div class="btn-group">
+        <button class="btn about" onclick="location.href='/about'">ℹ️ About</button>
+        <button class="btn login" onclick="location.href='/login'">🔐 Login</button>
+        <button class="btn signup" onclick="location.href='/signup'">📝 Sign Up</button>
+    </div>
+
+
+</div>
+
+</body>
+</html>

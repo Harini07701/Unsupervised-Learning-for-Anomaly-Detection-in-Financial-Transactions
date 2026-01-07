@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>💳 Transaction Risk Assessment 🔍 – Sentinel AI</title>
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Segoe UI', sans-serif;
+    background:
+      
+        url("static/result.jpg") no-repeat center center/cover;
+}
+
+/* Glassmorphism card */
+.card{
+    width:600px;
+    background:rgba(255,255,255,0.65);
+    backdrop-filter: blur(16px);
+    padding:35px 30px;
+    border-radius:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.25);
+}
+
+/* Heading */
+h2{
+    text-align:center;
+    color:#1f3c88;
+    margin-bottom:12px;
+}
+
+/* Subtitle */
+.subtitle{
+    text-align:center;
+    font-size:14px;
+    color:#555;
+    margin-bottom:20px;
+}
+
+/* Badges */
+.badge{
+    padding:10px 22px;
+    border-radius:25px;
+    font-weight:700;
+    display:inline-block;
+    font-size:14px;
+    margin-top:10px;
+}
+.normal{ background:linear-gradient(135deg,#d4edda,#a7f3d0); color:#065f46; }
+.low{ background:linear-gradient(135deg,#fff3cd,#fde68a); color:#78350f; }
+.medium{ background:linear-gradient(135deg,#ffe0b2,#fbbf24); color:#78350f; }
+.high{ background:linear-gradient(135deg,#f87171,#dc2626); color:#fff; }
+
+/* Sections */
+.section{
+    margin-top:25px;
+}
+.section strong{
+    font-size:16px;
+    color:#1f3c88;
+    margin-bottom:8px;
+    display:block;
+}
+.section ul{
+    padding-left:20px;
+    font-size:14px;
+    color:#333;
+}
+
+/* Links */
+.links a{
+    display:block;
+    margin:7px 0;
+    color:#1f3c88;
+    text-decoration:none;
+    font-weight:600;
+    font-size:14px;
+}
+.links a:hover{
+    text-decoration:underline;
+}
+
+/* Buttons */
+button{
+    margin-top:18px;
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:25px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+button:hover{
+    transform:translateY(-3px) scale(1.02);
+    box-shadow:0 18px 35px rgba(0,0,0,0.25);
+}
+.dashboard-btn{
+    background:linear-gradient(135deg,#a5b4fc,#3b82f6);
+    color:#fff;
+}
+.dashboard-btn:hover{
+    background:linear-gradient(135deg,#6366f1,#1e40af);
+}
+
+/* Emoji Footer */
+.emoji-footer{
+    text-align:center;
+    font-size:24px;
+    margin-top:25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>💳 Financial Transaction Risk Assessment 🔍🤖</h2>
+    <div class="subtitle">
+        Real-Time Machine Learning Based Fraud Detection ⚡
+    </div>
+
+    <!-- STATUS -->
+    <div class="section" style="text-align:center;">
+        {% if status == "Normal" %}
+            <span class="badge normal">✅ Normal Transaction 🟢</span>
+        {% elif risk == "Low Risk" %}
+            <span class="badge low">⚠️ Low Risk Anomaly 🟡</span>
+        {% elif risk == "Medium Risk" %}
+            <span class="badge medium">⚠️ Medium Risk Anomaly 🟠</span>
+        {% else %}
+            <span class="badge high">🚨 High Risk Anomaly 🔴</span>
+        {% endif %}
+    </div>
+
+    <!-- TRANSACTION DETAILS -->
+    <div class="section">
+        <strong>📄 Transaction Details</strong>
+        <ul>
+            <li>💰 Amount: ₹{{ amount }}</li>
+            <li>📍 Location Consistency Score: {{ v1 }}</li>
+            <li>🏪 Merchant Reliability Score: {{ v2 }}</li>
+            <li>📱 Device Trust Score: {{ v3 }}</li>
+            <li>⚡ Transaction Velocity Score: {{ v4 }}</li>
+        </ul>
+    </div>
+
+    <!-- RECOMMENDATIONS -->
+    <div class="section">
+        <strong>🔐 Security Recommendations</strong>
+        <ul>
+            {% if status == "Normal" %}
+                <li>Transaction is considered safe ✅</li>
+                <li>No additional verification required 🟢</li>
+            {% elif risk == "Low Risk" %}
+                <li>Monitor user behavior for unusual patterns 👀</li>
+                <li>Enable real-time transaction alerts ⚡</li>
+            {% elif risk == "Medium Risk" %}
+                <li>Apply step-up authentication (OTP / Biometric) 🔑</li>
+                <li>Request additional user verification 🛡️</li>
+            {% else %}
+                <li>Block transaction immediately 🚫</li>
+                <li>Initiate fraud investigation workflow 🕵️‍♂️</li>
+                <li>Notify security and compliance teams 📢</li>
+            {% endif %}
+        </ul>
+    </div>
+
+    <!-- LINKS -->
+    <div class="section links">
+        <strong>🌐 Real-Time Fraud Prevention Solutions</strong>
+        <p style="font-size:13px;color:#555;">
+            Platforms using real-time risk scoring & anomaly detection similar to this system:
+        </p>
+
+        <a href="https://stripe.com/radar" target="_blank">🔐 Stripe Radar – Live payment fraud detection</a>
+        <a href="https://www.visa.com/in/run-your-business/security/fraud-prevention.html" target="_blank">🛡 Visa Advanced Authorization – Transaction risk scoring</a>
+        <a href="https://www.mastercard.com/global/en/business/issuers/fraud-and-security/cyber-and-intelligence.html" target="_blank">💳 Mastercard Cyber & Intelligence – Fraud monitoring</a>
+        <a href="https://aws.amazon.com/fraud-detector/" target="_blank">☁️ Amazon Fraud Detector – ML-based real-time prevention</a>
+        <a href="https://www.fico.com/en/products/fico-fraud-solutions" target="_blank">📊 FICO Fraud Solutions – Banking-grade analytics</a>
+    </div>
+
+    <!-- NAVIGATION BUTTONS -->
+    <button onclick="window.location.href='/detect'">⬅ Back to Detection 🔄</button>
+    <button class="dashboard-btn" onclick="window.location.href='/dashboard'">📊 View Advanced Dashboard</button>
+
+
+</div>
+
+</body>
+</html>
